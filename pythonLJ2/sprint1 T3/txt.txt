@@ -1,0 +1,10 @@
+print("Dit werkt nog")
+
+# nu maken we een variabele met de naam van een ingebouwde functie
+print = "web01"
+
+print("Dit werkt niet meer")
+
+print maken we iets anders. daardoor werkt t niet.
+dit kan je makkelijk vinden door te kijken naar de eerste error met print. de kleur van print is dan een andere dan normaal, en str object is not callable. omdat het geen idee heeft wat het doet.
+print mag je maken wat je wilt. maar als je het callt en het is iets helemaal anders. dan werkt het niet en geeft het error.
