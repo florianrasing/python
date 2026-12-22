@@ -1,0 +1,1 @@
+Vergeten volledig te lezen. python is al af nu maar mijn planning was om eerst de connectie en de checks en limits te doen. dan printen en DAN pas starten. status eerst dan pas opstijgen als het kan.
